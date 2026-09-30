@@ -573,7 +573,7 @@
     <div class="modal-overlay" id="siteModal">
         <div class="modal-content" style="max-width: 600px; overflow-y: auto; scrollbar-width: none;">
             <button class="modal-close" onclick="closeSiteModal()">&times;</button>
-            <h2 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;" id="siteModalTitle">Site vitrine - 800€</h2>
+            <h2 style="font-size: 20px; font-weight: 600; margin-bottom: 8px;" id="siteModalTitle">Site vitrine - 99€/mois</h2>
             
             <form onsubmit="submitSiteForm(event)">
                 <input type="hidden" name="site_type" id="siteTypeInput">
@@ -930,12 +930,12 @@
                 title: 'Boutique en ligne'
             },
             'unique': {
-                title: 'Page unique - 500€'
+                title: 'Page unique - 59€/mois'
             }
         };
         
         titleEl.textContent = siteInfo[type].title;
-        document.getElementById('siteTypeInput').value = type === 'vitrine' ? 'Site vitrine (800€)' : type === 'boutique' ? 'Boutique en ligne (1200€)' : 'Page unique (500€)';
+        document.getElementById('siteTypeInput').value = type === 'vitrine' ? 'Site vitrine (99€/mois)' : type === 'boutique' ? 'Boutique en ligne (149€/mois)' : 'Page unique (59€/mois)';
         
         // Afficher le formulaire approprié
         if (type === 'boutique') {
@@ -1217,8 +1217,7 @@ Informations complémentaires: ${autres}
             <div class="pricing-card p-8 flex flex-col">
                 <h3 class=" text-lg mb-1">Page unique</h3>
                 <div class="text-2xl mb-1 leading-tight">
-                    <span class="text-[10px] font-medium text-gray-400 uppercase tracking-widest block mb-0.5">à partir de</span>
-                    500€ <span class="text-sm text-gray-400">TTC</span>
+                    59€ <span class="text-sm text-gray-400">/ mois</span>
                 </div>
                 <p class="text-[11px] text-gray-400 mb-6">30€ par an, sans engagement</p>
                 <ul class="text-sm space-y-3 mb-8 text-gray-600 flex-grow">
@@ -1232,8 +1231,7 @@ Informations complémentaires: ${autres}
             <div class="pricing-card p-8 flex flex-col">
                 <h3 class="text-lg mb-1">Site vitrine</h3>
                 <div class="text-2xl mb-1 leading-tight">
-                    <span class="text-[10px] font-medium text-gray-400 uppercase tracking-widest block mb-0.5">à partir de</span>
-                    800€ <span class="text-sm text-gray-400">TTC</span>
+                    99€ <span class="text-sm text-gray-400">/ mois</span>
                 </div>
                 <p class="text-[11px] text-gray-400 mb-6">30€ par an, sans engagement</p>
                 <ul class="text-sm space-y-3 mb-8 text-gray-600 flex-grow">
@@ -1248,8 +1246,7 @@ Informations complémentaires: ${autres}
                 <h3 class=" text-lg mb-1">Boutique en ligne</h3>
                 <div class="flex items-center gap-2 mb-1">
                     <div class="text-2xl leading-tight">
-                        <span class="text-[10px] text-gray-400 uppercase tracking-widest block mb-0.5">à partir de</span>
-                        1200€ <span class="text-sm text-gray-400">TTC</span>
+                        149€ <span class="text-sm text-gray-400">/ mois</span>
                     </div>
                 </div>
                 <p class="text-[11px] text-gray-400 mb-6">30€ par an, sans engagement</p>
