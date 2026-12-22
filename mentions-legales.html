@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions légales - Aureum Studio</title>
+    <meta name="description" content="Mentions légales du site aureumstudio.fr : éditeur, coordonnées et hébergeur.">
+    <link rel="canonical" href="https://aureumstudio.fr/mentions-legales.html">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mentions légales - Aureum Studio">
+    <meta property="og:description" content="Mentions légales du site aureumstudio.fr : éditeur, coordonnées et hébergeur.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aureumstudio.fr/mentions-legales.html">
+    <meta property="og:site_name" content="Aureum">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #ffffff; 
+            color: #111; 
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        @media (max-width: 767px) {
+            .logo-text { margin-top: 0; }
+            .logogram { margin-left: -20px; }
+            button[aria-label="Menu"] { margin-right: -8px; }
+        }
+
+        footer .logogram { margin-left: 0; }
+
+        /* H1 caché pour SEO */
+        .seo-h1 {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .logo-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 16.92px;
+            letter-spacing: -0.02em;
+            color: #000;
+            margin-top: 5px;
+        }
+
+        .dropdown { position: relative; margin-top: -3px; }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            min-width: 160px;
+            padding: 8px 0;
+            z-index: 50;
+        }
+        .dropdown:hover .dropdown-menu { display: block; }
+        .dropdown-item {
+            display: block;
+            padding: 10px 16px;
+            color: #000;
+            font-size: 14px;
+            text-decoration: none;
+        }
+        .dropdown-item:hover { background: #f3f4f6; }
+
+        .nav-link { color: #000; font-size: 14px; transition: color 0.2s; }
+        
+        /* Form styles */
+        .form-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 32px;
+        }
+        @media (max-width: 767px) {
+            .form-card {
+                padding: 0px;                border: none;            }
+        }
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: #000;
+        }
+
+        /* Modal Contact (Identique aux autres pages) */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 100;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal-content {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            max-width: 520px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            scrollbar-width: none;
+            position: relative;
+            animation: modalIn 0.3s ease;
+        }
+        .modal-content::-webkit-scrollbar { display: none; }
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 767px) {
+            .modal-content {
+                width: 95%;
+                max-width: 95vw;
+            }
+        }
+        .modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+        }
+        .contact-options { display: flex; flex-direction: column; gap: 12px; }
+        .contact-option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .contact-option:hover { border-color: #000; background: #fafafa; }
+        .contact-icon {
+            width: 44px;
+            height: 44px;
+            background: #f3f4f6;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .contact-info { display: flex; flex-direction: column; }
+        .contact-title { font-weight: 600; font-size: 15px; }
+        .contact-desc { font-size: 13px; color: #666; }
+        
+        .btn-action {
+            margin-top: 2px;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            border-radius: 16px;
+            padding: 8px 20px;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .btn-action:hover {
+            background-color: #333;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: #111;
+        }
+        .form-submit { width: 100%; background: #000; color: white; border: none; padding: 14px; border-radius: 8px; font-size: 14px; font-weight: 500; cursor: pointer; transition: background 0.2s; }
+        .form-submit:hover { background: #333; }
+
+        footer {
+            background: #f9fafb;
+            padding: 60px 0 40px;
+            margin-top: auto;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        @media (max-width: 768px) {
+            .footer-content {
+                padding: 0 20px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+        }
+        @media (max-width: 480px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .footer-brand p {
+            font-size: 14px;
+            color: #666;
+            margin-top: 12px;
+            max-width: 300px;
+        }
+        .footer-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .footer-links a {
+            font-size: 14px;
+            color: #666;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover { color: #000; }
+        .footer-bottom {
+            border-top: 1px solid #e5e7eb;
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .footer-copyright {
+            font-size: 12px;
+            color: #666;
+        }
+        .footer-social {
+            display: flex;
+            gap: 16px;
+        }
+        .footer-social a {
+            color: #666;
+            font-size: 18px;
+            transition: color 0.2s;
+        }
+        .footer-social a:hover { color: #000; }
+    
+        .legal { box-sizing: border-box; max-width: 780px; margin: 0 auto; padding: 32px 24px 96px; width: 100%; }
+        .legal h1 { font-size: 36px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
+        .legal .maj { font-size: 13px; color: #666; margin-bottom: 40px; }
+        .legal h2 { font-size: 19px; font-weight: 600; margin: 36px 0 10px; }
+        .legal p, .legal li { font-size: 15px; line-height: 1.7; color: #374151; }
+        .legal p { margin-bottom: 12px; }
+        .legal ul { list-style: disc; padding-left: 20px; margin-bottom: 12px; }
+        .legal li { margin-bottom: 6px; }
+        .legal a { color: #111; text-decoration: underline; }
+        .legal dl { display: grid; grid-template-columns: 200px 1fr; gap: 10px 20px; font-size: 15px; line-height: 1.6; }
+        .legal dt { color: #666; }
+        .legal dd { color: #111; margin: 0; overflow-wrap: anywhere; }
+        .legal button { background: #000; color: #fff; border-radius: 8px; padding: 12px 20px; font-size: 14px; font-weight: 500; cursor: pointer; }
+        @media (max-width: 640px) {
+            .legal h1 { font-size: 28px; }
+            .legal dl { grid-template-columns: 1fr; gap: 2px; }
+            .legal dd { margin-bottom: 12px; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="flex justify-between items-center px-12 py-8 max-w-7xl mx-auto w-full flex-shrink-0">
+        <div class="flex items-center gap-2 w-[113px]">
+            <div class="logogram">
+                <svg width="24" height="21" viewBox="0 0 24 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21.0499 2.33172e-08L23.6857 4.54943L21.0499 9.09886H15.7784L13.1426 4.54943L15.7784 0L21.0499 2.33172e-08Z" fill="black"/>
+                    <path d="M7.90734 2.33172e-08L17.0784 15.8147L14.4426 20.3641H9.17107L0 4.54943L2.63578 0L7.90734 2.33172e-08Z" fill="black"/>
+                </svg>
+            </div>
+            <span class="logo-text">Aureum</span>
+        </div>
+        
+        <!-- Mobile menu button (3 bars) - visible only on small screens -->
+        <button class="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-1.5 cursor-pointer" onclick="toggleMobileMenu()" aria-label="Menu">
+            <span class="w-6 h-0.5 bg-black block"></span>
+            <span class="w-6 h-0.5 bg-black block"></span>
+            <span class="w-6 h-0.5 bg-black block"></span>
+        </button>
+        
+        <nav class="hidden md:flex gap-8">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="avantages.html" class="nav-link">Avantages</a>
+            <div class="dropdown">
+                <a href="#" class="nav-link">Services ▾</a>
+                <div class="dropdown-menu">
+                    <a href="maintenance.html" class="dropdown-item">Maintenance</a>
+                    <a href="siteweb.html" class="dropdown-item">Site web</a>
+                    <a href="referencement.html" class="dropdown-item">Référencement</a>
+                </div>
+            </div>
+            <a href="blog.html" class="nav-link">Blog</a>
+        </nav>
+
+        <a href="contact.html" class="hidden md:block btn-action" style="text-decoration:none;">Passer à l'action</a>
+    </header>
+
+    <!-- Mobile Menu Overlay - slides from right -->
+    <div id="mobileMenu" class="fixed inset-y-0 right-0 w-80 max-w-full bg-white z-50 hidden transform translate-x-full transition-transform duration-300 flex-col">
+        <div class="flex justify-end items-center px-6 py-6 border-b border-gray-100">
+            <button onclick="toggleMobileMenu()" aria-label="Fermer le menu" class="w-8 h-8 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+            </button>
+        </div>
+        <nav class="flex flex-col items-center gap-8 py-12">
+            <a href="index.html" class="nav-link text-2xl">Accueil</a>
+            <a href="avantages.html" class="nav-link text-2xl">Avantages</a>
+            <a href="maintenance.html" class="nav-link text-2xl">Maintenance</a>
+            <a href="siteweb.html" class="nav-link text-2xl">Site web</a>
+            <a href="referencement.html" class="nav-link text-2xl">Référencement</a>
+            <a href="blog.html" class="nav-link text-2xl">Blog</a>
+            <a href="contact.html" class="nav-link text-2xl">Contact</a>
+        </nav>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('translate-x-full');
+        }
+    </script>
+
+    <main class="legal">
+        <h1>Mentions légales</h1>
+        <p class="maj">Dernière mise à jour : 22 décembre 2026</p>
+
+        <h2>Éditeur du site</h2>
+        <dl>
+            <dt>Entreprise</dt><dd>Francis Castronovo, entrepreneur individuel (EI)</dd>
+            <dt>Nom commercial</dt><dd>Aureum Studio</dd>
+            <dt>Adresse</dt><dd>11 rue des Guignieres, 78440 Porcheville, France</dd>
+            <dt>SIREN</dt><dd>107 486 060, immatriculé au Registre national des entreprises (RNE)</dd>
+            <dt>SIRET</dt><dd>107 486 060 00018</dd>
+            <dt>Code APE</dt><dd>6201Z – Programmation informatique</dd>
+            <dt>TVA</dt><dd>TVA non applicable, article 293 B du CGI (article L. 233-3 du CIBS à compter du 1er janvier 2027)</dd>
+            <dt>Téléphone</dt><dd><a href="tel:+33766226733">07 66 22 67 33</a></dd>
+            <dt>E-mail</dt><dd><a href="mailto:contact@aureumstudio.fr">contact@aureumstudio.fr</a></dd>
+        </dl>
+        <h2>Directeur de la publication</h2>
+        <p>Francis Castronovo.</p>
+        <h2>Hébergeur</h2>
+        <dl>
+            <dt>Société</dt><dd>GitHub, Inc. (service GitHub Pages)</dd>
+            <dt>Adresse</dt><dd>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+            <dt>Téléphone</dt><dd>+1 877 448 4820</dd>
+            <dt>Site</dt><dd><a href="https://github.com">github.com</a></dd>
+        </dl>
+        <h2>Propriété intellectuelle</h2>
+        <p>Les textes, le logo, le design et le code de ce site sont protégés par le droit d’auteur. Toute reproduction sans autorisation écrite est interdite. Les marques et logos cités appartiennent à leurs propriétaires respectifs.</p>
+        <h2>Données personnelles et cookies</h2>
+        <p>Le traitement de vos données est expliqué dans la <a href="confidentialite.html">politique de confidentialité</a>. Les conditions de nos prestations figurent dans les <a href="cgv.html">conditions générales de vente</a>.</p>
+        <h2>Signaler un problème</h2>
+        <p>Pour signaler une erreur ou un contenu qui pose problème, écrivez à <a href="mailto:contact@aureumstudio.fr">contact@aureumstudio.fr</a>.</p>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="flex items-center gap-2">
+                        <div class="logogram">
+                            <svg width="24" height="21" viewBox="0 0 24 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21.0499 2.33172e-08L23.6857 4.54943L21.0499 9.09886H15.7784L13.1426 4.54943L15.7784 0L21.0499 2.33172e-08Z" fill="black"/>
+                                <path d="M7.90734 2.33172e-08L17.0784 15.8147L14.4426 20.3641H9.17107L0 4.54943L2.63578 0L7.90734 2.33172e-08Z" fill="black"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Aureum</span>
+                    </div>
+                    <p>Agence web spécialisée dans la création de sites performants et le référencement SEO.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <div class="footer-links">
+                        <a href="siteweb.html">Création de sites</a>
+                        <a href="referencement.html">Référencement</a>
+                        <a href="maintenance.html">Maintenance</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Entreprise</h4>
+                    <div class="footer-links">
+                        <a href="blog.html">Blog</a>
+                        <a href="contact.html">Contact</a>
+    
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Légal</h4>
+                    <div class="footer-links">
+                        <a href="mentions-legales.html">Mentions légales</a>
+                        <a href="confidentialite.html">Confidentialité</a>
+                        <a href="cgv.html">CGV</a>
+                        <a href="confidentialite.html#cookies">Gérer mes cookies</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2026 Aureum. Tous droits réservés.</span>
+                <div class="footer-social">
+                    <a href="https://instagram.com/aureumstudio.fr" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
